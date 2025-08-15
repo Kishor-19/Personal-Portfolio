@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Weather Forecast",
+    "imageSrc": "https://images.unsplash.com/photo-1501973801540-537f08ccae7b?w=800",
+    "description": "This is a project made to learn about the  API and Live detection.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Admin Dashborad",
+    "imageSrc": "https://cdn-icons-png.flaticon.com/128/8292/8292525.png",
+    "description": "This is a project made to learn about React components ",
+    "skills": ["React", "Express", "Node", "Sass"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Portfolio Website",
+    "imageSrc": "projects/project.png",
+    "description": "This is a project made to learn the latest languages and Features",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+]

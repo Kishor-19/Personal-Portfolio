@@ -1,0 +1,29 @@
+[
+  {
+    "role": "Frontend Developer",
+    "organization": "Codemind Technology",
+    "startDate": "Feb, 2024",
+    "endDate": "July, 2024",
+    "experiences": ["Develop and maintain responsive, cross-browser compatible web interfaces. ", "Reduced load times by 50%"],
+    "imageSrc": "history/google.png"
+  },
+  {
+    "role": "UI Designer",
+    "organization": "Codemind Technology",
+    "startDate": "Aug, 2024",
+    "endDate": "Aug, 2024",
+    "experiences": ["Worked on Windows 11", "Designed the control panel"],
+    "imageSrc": "history/microsoft.png"
+  },
+  {
+    "role": "Web Development Intern",
+    "organization": "Elite Software",
+    "startDate": "Apr, 2023",
+    "endDate": "Jun, 2023",
+    "experiences": [
+      "Worked on component library",
+      "Helped create UI components"
+    ],
+    "imageSrc": "history/netflix.png"
+  }
+]
